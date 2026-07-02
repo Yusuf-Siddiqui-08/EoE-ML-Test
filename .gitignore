@@ -1,0 +1,10 @@
+# Generated plots
+predicted_vs_actual.png
+residuals.png
+feature_importance.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
