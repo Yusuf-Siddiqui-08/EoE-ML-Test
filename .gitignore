@@ -1,7 +1,4 @@
-# Generated plots
-predicted_vs_actual.png
-residuals.png
-feature_importance.png
+# Generated plots are committed so they render in README.md
 
 # Python
 __pycache__/
